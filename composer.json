@@ -1,0 +1,16 @@
+{
+    "name": "ruccudb/ruccudb",
+    "description": "Verifiable tabular storage engine for PHP.",
+    "type": "library",
+    "license": "proprietary",
+    "homepage": "https://ruccudb.com",
+    "authors": [
+        {
+            "name": "Andreas Schmidt",
+            "homepage": "https://andreas-schmidt-arts.de"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    }
+}
