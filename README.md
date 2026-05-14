@@ -1,2 +1,3 @@
-# ruccudb
-Verifiable tabular storage engine for PHP
+# RuccuDB
+Verifiable tabular storage engine.
+Project under active development. More soon.
